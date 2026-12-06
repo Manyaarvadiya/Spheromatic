@@ -1,0 +1,42 @@
+{
+  "debug": false,
+  "load": false,
+  "vertex": "spheromatic:universe/planet/ring/flat",
+  "fragment": "spheromatic:universe/planet/ring/flat",
+  "attributes": [
+    { "name": "Position", "type": "vec3" }
+  ],
+  "samplers": [
+    { "name": "Ring", "type":"2D" }
+  ],
+  "uniforms": [
+    { "name": "ViewMat", "type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "ModelMat", "type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "ProjMat","type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    {"name": "PlanetInvModelMat", "type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name":"NormalMat", "type": "mat3", "values": [1.0,0.0,0.0, 0.0,1.0,0.0, 0.0,0.0,1.0] },
+    { "name": "CameraPosition", "type": "vec3", "values": [0.0, 0.0, 0.0] },
+    { "name":"CameraLocal", "type": "vec3", "values": [0.0, 1.0, 0.0] },
+    { "name": "LightPosition", "type": "vec3", "values": [0, 10, 0] },
+    { "name": "LightColor", "type": "vec3", "values": [1.0, 1.0, 1.0] },
+    { "name": "AmbientStrength", "type": "float", "values": [0.1] },
+    {"name":"SpecularStrength", "type": "float", "values": [1.35] },
+    {"name": "Shininess", "type": "float", "values": [160] },
+    { "name": "ShadowIntensity", "type": "float", "values": [0.2] },
+    { "name": "InScale","type": "float", "values":[64] },
+    { "name": "OutScale", "type": "float", "values": [128] },
+    {"name": "InRatio", "type": "float", "values": [0.5] },
+    {"name": "RingWidthRatio", "type": "float", "values": [0.5] },
+    { "name": "RingTierReach", "type": "float", "count": 5, "values": [0.0, 0.0, 0.0, 0.0, 0.0] },
+    { "name": "RingTierTau", "type": "float", "count": 5, "values": [0.0, 0.0, 0.0, 0.0, 0.0] },
+    { "name": "RingTierEdge", "type": "float", "count": 5, "values": [0.0, 0.0, 0.0, 0.0, 0.0] },
+    { "name": "RingProjScale", "type": "float", "values": [1.0] },
+    { "name": "RingHeight", "type": "float", "values": [1.0] },
+    { "name": "RingPresence", "type": "float", "values": [0.0] },
+    { "name": "RingCameraHeight", "type": "float", "values": [0.0] },
+    { "name": "RingOuterReach", "type": "float", "values": [0.0] },
+    { "name": "RingTauMax", "type": "float", "values": [0.0] },
+    { "name": "RingTauSum", "type": "float", "values": [0.0] },
+    { "name": "NeedsOcclusion", "type": "bool", "values": [false] }
+  ]
+}

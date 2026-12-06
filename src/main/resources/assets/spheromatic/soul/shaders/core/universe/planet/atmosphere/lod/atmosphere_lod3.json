@@ -1,0 +1,25 @@
+{
+  "debug": false,
+  "load": false,
+  "vertex": "cosmos:common/vertex/local_ray",
+  "fragment": "spheromatic:universe/planet/atmosphere/atmosphere",
+  "defines": [
+    { "flag": "LOCAL_RAY_SUN" },
+    { "flag": "LOD_LEVEL", "value": 3 }
+  ],
+  "attributes": [
+    { "name": "Position", "type": "vec3" }
+  ],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "InvModelViewMat", "type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "ProjMat", "type": "mat4", "values": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "LightDir", "type": "vec3", "values": [1.0, 0.0, 0.0] },
+    { "name": "WaveLength", "type": "vec3", "values": [700, 540, 440] },
+    { "name": "Falloff", "type": "float", "values": [3.5] },
+    { "name": "Scatter", "type": "float", "values": [20] },
+    { "name": "Radius", "type": "float", "values": [20.0] },
+    { "name": "Thickness", "type": "float", "values": [4.0] }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "debug": false,
+  "load": false,
+  "vertex": "cosmos:common/vertex/local_ray",
+  "fragment": "spheromatic:universe/star/star",
+  "defines": [
+    { "flag": "COLOR_TEMPERATURE" }
+  ],
+  "attributes": [
+    { "name": "Position", "type": "vec3" }
+  ],
+  "samplers": [
+    { "name": "Gradient", "type": "2D" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "mat4", "value": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "ProjMat", "type": "mat4", "value": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "InvModelViewMat", "type": "mat4", "value": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "Temperature", "type": "float", "value": [5800] },
+    { "name": "Intensity", "type": "float", "value": [1.4] },
+    { "name": "Thickness", "type": "float", "value": [0.07] }
+  ]
+}

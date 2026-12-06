@@ -1,0 +1,23 @@
+{
+  "debug": false,
+  "load": false,
+  "vertex": "cosmos:common/vertex/local_ray",
+  "fragment": "spheromatic:universe/black_hole/black_hole_warp",
+  "defines": [
+    { "flag": "COLOR_WARP" }
+  ],
+  "attributes": [
+    { "name": "Position", "type": "vec3" }
+  ],
+  "samplers": [
+    { "name": "Diffuse", "type": "2D" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "mat4", "value": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "ProjMat", "type": "mat4", "value": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "InvModelViewMat", "type": "mat4", "value": [1.0,0.0,0.0,0.0, 0.0,1.0,0.0,0.0, 0.0,0.0,1.0,0.0, 0.0,0.0,0.0,1.0] },
+    { "name": "Fov", "type": "float", "value": [0] },
+    { "name": "AspectRatio", "type": "float", "value": [0] },
+    { "name": "SS_GameTime", "type": "float", "value": [0] }
+  ]
+}

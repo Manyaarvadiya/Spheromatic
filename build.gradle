@@ -1,0 +1,93 @@
+plugins {
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = '0.7.2'
+group = 'net.cosmos.spheromatic'
+archivesBaseName = 'CH-Spheromatic'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+sourceSets.main.resources.srcDirs += 'src/generated/resources'
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+
+    accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+
+    copyIdeResources = true
+
+    runs {
+        client {
+
+        }
+
+        server {
+
+        }
+
+        data {
+            workingDirectory project.file('run')
+            args '--mod', 'spheromatic', '--all',
+                    '--output', file('src/generated/resources/'),
+                    '--existing', file('src/main/resources/')
+            mods { spheromatic { source sourceSets.main } }
+        }
+
+        configureEach {
+            workingDirectory project.file('run')
+
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                spheromatic {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+    mavenCentral()
+
+    maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+}
+
+mixin {
+    add sourceSets.main, 'mixins.spheromatic.refmap.json'
+    config 'mixins.spheromatic.json'
+
+    debug.verbose = true
+    debug.export = true
+    dumpTargetOnFailure = true
+}
+
+jar {
+    dependsOn compileJava
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.0'
+
+    annotationProcessor 'org.spongepowered:mixin:0.8.7:processor'
+
+    implementation fg.deobf("net.soul.shade:SoulShade-Forge-1.0.0:1.0.0")
+    implementation fg.deobf("net.distant.cosmos:CosmicHorizons-0.1.0.3:0.1.0.3")
+
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

@@ -1,0 +1,3 @@
+~Normal(Position)
+~Tangent(Auto)
+connect("spheromatic:models/universe/sphere_lod4.obj")

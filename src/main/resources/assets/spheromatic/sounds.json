@@ -1,0 +1,11 @@
+{
+  "panorama.spheromatic": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "spheromatic:panorama/spheromatic",
+        "stream": true
+      }
+    ]
+  }
+}

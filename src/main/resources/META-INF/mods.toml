@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="PolyForm-Noncommercial-1.0.0"
+
+[[mods]]
+modId="spheromatic"
+version="0.7.2"
+displayName="CH Spheromatic"
+displayURL="https://discord.gg/XgRm5YefPk"
+logoFile="logo.png"
+credits="GHO__ST"
+authors="GHO__ST"
+description="Turns Cosmic Horizons 3D Space Mod Bodies into Spheres ,This is the perfect addon if you want realistic looking planets from cosmic horizons"
+
+[[dependencies.spheromatic]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.spheromatic]]
+modId="cosmos"
+mandatory=true
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
