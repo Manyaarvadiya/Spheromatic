@@ -18,7 +18,7 @@ Of course, not as realistic as the official addon called **CH: Realio**, which i
 
 ### Compatibility
 
-This addon is designed to work with **Cosmic Horizons**.
+This addon is designed to work with **Cosmic Horizons** and its Future Official Addons
 
 **Get Cosmic Horizons:**
 
