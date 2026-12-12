@@ -84,7 +84,7 @@ dependencies {
     annotationProcessor 'org.spongepowered:mixin:0.8.7:processor'
 
     implementation fg.deobf("net.soul.shade:SoulShade-Forge-1.0.0:1.0.0")
-    implementation fg.deobf("net.distant.cosmos:CosmicHorizons-0.1.0.3:0.1.0.3")
+    implementation fg.deobf("net.distant.cosmos:CosmicHorizons-0.1.0.4:0.1.0.4")
 
 }
 
